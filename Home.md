@@ -1,3 +1,3 @@
 Welcome to the Sabari wiki!
-Hi I am Sabri.
+Hi I am Sabari.
 I am travel with you. 
